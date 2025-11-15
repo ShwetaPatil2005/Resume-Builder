@@ -52,7 +52,7 @@ cd resume-builder
 php -S localhost:8000
 
 4️⃣ Open the project in browser
-http://localhost:8000/second.html
+http://localhost:8000/index.html
 
 ## 📌 Future Improvements
 
