@@ -1,0 +1,63 @@
+# ------------------------------
+# OS Files
+# ------------------------------
+.DS_Store
+Thumbs.db
+
+# ------------------------------
+# Node / Package Managers (if used)
+# ------------------------------
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ------------------------------
+# PHP / Server Files
+# ------------------------------
+vendor/
+composer.lock
+
+# Ignore environment files (very important)
+.env
+.env.local
+.env.*.local
+
+# ------------------------------
+# Logs & Cache
+# ------------------------------
+*.log
+*.cache
+*.tmp
+*.swp
+*.bak
+
+# PHP cache
+cache/
+tmp/
+
+# ------------------------------
+# IDE / Editor Settings
+# ------------------------------
+.vscode/
+.ipynb_checkpoints/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# ------------------------------
+# Build or Dist Files (if ever used)
+# ------------------------------
+dist/
+build/
+
+# ------------------------------
+# Misc
+# ------------------------------
+*.zip
+*.tar
+*.gz
+*.rar
